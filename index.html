@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>To-Do List — Task 2 (DOM Manipulation)</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="sheet">
+    <header class="title-block">
+      <span class="eyebrow">Task 02</span>
+      <h1>To-Do List</h1>
+      <p>Add and remove tasks dynamically — every item below is created and destroyed with JavaScript, nothing is hard-coded in the HTML.</p>
+    </header>
+
+    <main>
+      <form id="add-form" class="add-form">
+        <input
+          type="text"
+          id="task-input"
+          placeholder="What do you need to do?"
+          autocomplete="off"
+        />
+        <button type="submit" class="btn btn--primary">Add task</button>
+      </form>
+
+      <div class="filters">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="active">Active</button>
+        <button class="filter-btn" data-filter="completed">Completed</button>
+        <span class="counter" id="task-counter">0 tasks</span>
+      </div>
+
+      <ul id="task-list" class="task-list"></ul>
+
+      <p class="empty-state" id="empty-state">Nothing here yet — add your first task above.</p>
+
+      <div class="list-actions">
+        <button class="btn btn--ghost" id="clear-completed">Clear completed</button>
+      </div>
+    </main>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
